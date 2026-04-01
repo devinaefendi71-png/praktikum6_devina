@@ -1,0 +1,23 @@
+{
+  "name": "praktikum6_devina",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest" 
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devinaefendi71-png/praktikum6_devina.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/devinaefendi71-png/praktikum6_devina/issues"
+  },
+  "homepage": "https://github.com/devinaefendi71-png/praktikum6_devina#readme",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
